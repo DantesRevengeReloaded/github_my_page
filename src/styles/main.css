@@ -1717,9 +1717,106 @@ h1 {
   color: var(--spectrum-tag-color);
 }
 
+.hub-agents--spectrum {
+  border-color: rgba(162, 122, 255, 0.32);
+  background: linear-gradient(135deg, rgba(162, 122, 255, 0.12), rgba(7, 7, 12, 0.95));
+}
+
+.hub-agents__grid.hub-agents__grid--spectrum {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 720px) {
+  .hub-agents__grid.hub-agents__grid--spectrum {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hub-highlight--spectrum {
+  border-color: rgba(162, 122, 255, 0.3);
+  background: radial-gradient(circle at 15% 15%, rgba(162, 122, 255, 0.14), transparent 55%), rgba(7, 7, 14, 0.94);
+}
+
+.hub-spectrum-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 6px 0 8px;
+}
+
+@media (max-width: 720px) {
+  .hub-spectrum-pillars {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hub-spectrum-pillar {
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(162, 122, 255, 0.24);
+  background: rgba(12, 7, 22, 0.72);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hub-spectrum-pillar__label {
+  margin: 0;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #c4abff;
+}
+
+.hub-spectrum-pillar p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
 .hub-agents__grid--spectrum .hub-agent {
   border-color: rgba(162, 122, 255, 0.4);
   background: radial-gradient(circle at 20% 20%, rgba(162, 122, 255, 0.2), transparent 60%), rgba(9, 3, 12, 0.92);
+}
+
+.hub-agents__grid--spectrum .hub-agent__eyebrow {
+  color: #c4abff;
+}
+
+.hub-repo-callout--spectrum {
+  background: rgba(162, 122, 255, 0.06);
+  border-color: rgba(162, 122, 255, 0.28);
+}
+
+.hub-repo-callout--spectrum:hover,
+.hub-repo-callout--spectrum:focus-visible {
+  border-color: rgba(162, 122, 255, 0.65);
+}
+
+.hub-repo-callout__media--spectrum {
+  border-color: rgba(162, 122, 255, 0.35);
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.08), transparent 60%),
+    radial-gradient(circle at 80% 80%, rgba(162, 122, 255, 0.3), transparent 60%),
+    rgba(9, 3, 12, 0.85);
+}
+
+.hub-repo-callout__cta--spectrum {
+  color: #c4abff;
+}
+
+.hub-meta__link {
+  color: #c4abff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(196, 171, 255, 0.35);
+  transition: color 180ms ease, border-color 180ms ease;
+}
+
+.hub-meta__link:hover {
+  color: var(--fg);
+  border-color: #c4abff;
 }
 
 .hub-cta {
