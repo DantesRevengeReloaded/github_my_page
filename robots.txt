@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dantesrevengereloaded.github.io/github_my_page/sitemap.xml

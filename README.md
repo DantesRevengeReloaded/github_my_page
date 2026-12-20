@@ -1,32 +1,20 @@
-# Minimal GitHub Pages Portfolio
+# Konstantinos L. Karakostas (Κωνσταντίνος Λ. Καρακώστας) — Engineering Portfolio
 
-A lightweight starter for a personal portfolio. The UI is still a simple "Hello World", but the remaining folders focus entirely on visuals and assets you'll grow over time.
+**AI Systems & Data Builder** in Athens, Greece · Creator of **[PokoSpectrum](https://pokospectrum.com)** · 13+ years in financial-legal operations & automation.
 
-## What's Inside Now
+- **Live Portfolio (English):** [dantesrevengereloaded.github.io/github_my_page/](https://dantesrevengereloaded.github.io/github_my_page/)
+- **Ελληνική Έκδοση (Greek):** [dantesrevengereloaded.github.io/github_my_page/el/](https://dantesrevengereloaded.github.io/github_my_page/el/)
+- **Flagship AI Platform:** [pokospectrum.com](https://pokospectrum.com/)
+- **LinkedIn:** [Konstantinos L. Karakostas](https://www.linkedin.com/in/constantinoskarakostas/)
+- **Contact:** `c.karakostas10@gmail.com`
 
-```
-root
-├── index.html          # Temporary landing page
-├── src/                # Styles, scripts, and future components
-│   ├── assets/         # Images, icons, fonts, videos
-│   ├── styles/         # global/base/layout/theme CSS
-│   └── scripts/        # Vanilla JS + modules
-├── public/             # Files copied directly to the site root
-├── LICENSE             # MIT by default
-├── README.md           # You are here
-└── .gitignore          # Keeps builds and OS cruft out of git
-```
+---
 
-## Quick Start (GitHub Pages)
+## Shipped Public Systems
 
-1. Commit this repo and push it to GitHub.
-2. Open **Settings → Pages**, choose **Deploy from branch**, and select `main` + `/root`.
-3. Edit `index.html`, `src/styles/main.css`, and `src/scripts/main.js` to reflect your real portfolio story.
-
-## Next Design-Focused Steps
-
-- Flesh out sections under `src/sections/` and components under `src/components/` as layouts emerge.
-- Drop hero/preview assets into `src/assets/` and reference them from the HTML.
-- Add a bundler or static-site generator later if the project outgrows this simple setup.
-
-Happy building! 🚀
+| Project | Domain | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **PokoSpectrum** | Multi-Agent Geopolitical & Macroeconomic AI Platform | Python, FastAPI, DeBERTa-v3 NLI, ChromaDB, PostgreSQL, Celery, Redis, React 19, Docker | [Live Platform](https://pokospectrum.com/) · [Architecture Repo](https://github.com/DantesRevengeReloaded/pokospectrum_github) |
+| **PokoPred** | ML Football Forecasting & Geospatial Analytics | Python, PostgreSQL (local & Neon), Ensemble ML, Plotly/MapLibre, Streamlit | [Live Console](https://apppokopred-dwcxqnx6ueh3u8eqptwah2.streamlit.app/) · [Dashboard Repo](https://github.com/DantesRevengeReloaded/streamlit_pokopred) |
+| **PokoNet** | Multi-Country OpenVPN Client & DNS Leak Protection (Ubuntu) | Python 3 (zero extra deps), OpenVPN 2.7, GTK 3, `resolvectl` / `systemd-resolved` | [Public Repo](https://github.com/DantesRevengeReloaded/myvpn) |
+| **PokoDler 1990** | Local-First Cross-Platform Media & Metadata Pipeline | FastAPI, SQLite, Vanilla JS, `pywebview`, `yt-dlp` (Ubuntu & Windows) | [Public Repo](https://github.com/DantesRevengeReloaded/ytdler_poko1990) |
